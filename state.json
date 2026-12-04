@@ -1,1 +1,20 @@
-{}
+{
+  "neoex_buy": {
+    "history": [
+      [
+        1796418790,
+        192000
+      ]
+    ],
+    "last_alert_ts": 0
+  },
+  "neoex_sell": {
+    "history": [
+      [
+        1796418790,
+        200000
+      ]
+    ],
+    "last_alert_ts": 0
+  }
+}
