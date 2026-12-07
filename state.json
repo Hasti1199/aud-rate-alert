@@ -4,18 +4,26 @@
       [
         1796680512,
         192000
+      ],
+      [
+        1796684315,
+        190500
       ]
     ],
-    "last_alert_ts": 0
+    "last_alert_ts": 1796684315
   },
   "neoex_sell": {
     "history": [
       [
         1796680512,
         198000
+      ],
+      [
+        1796684315,
+        197000
       ]
     ],
-    "last_alert_ts": 0
+    "last_alert_ts": 1796684315
   },
   "alanchand_sell": {
     "history": [
